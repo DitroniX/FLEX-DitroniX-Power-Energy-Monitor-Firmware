@@ -3,11 +3,13 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [FLEX LITE Test Code](FLEX%20LITE%20Test%20Code/) | PlatformIO project files and examples. |
-| [FLEX LITE Test Code for EPEM ATM90E32](FLEX%20LITE%20Test%20Code%20for%20EPEM%20ATM90E32/) | PlatformIO project files and examples. |
-| [FLEX LITE Test Code for EPEM ATM90E36](FLEX%20LITE%20Test%20Code%20for%20EPEM%20ATM90E36/) | PlatformIO project files and examples. |
+| [FLEX LITE Test Code](FLEX%20LITE%20Test%20Code/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |
+| [FLEX LITE Test Code for EPEM ATM90E32](FLEX%20LITE%20Test%20Code%20for%20EPEM%20ATM90E32/) | Exercise the named ATM90-series metering chip and inspect its measurements. |
+| [FLEX LITE Test Code for EPEM ATM90E36](FLEX%20LITE%20Test%20Code%20for%20EPEM%20ATM90E36/) | Exercise the named ATM90-series metering chip and inspect its measurements. |
 <!-- /ditronix-code-index -->
 
 **FleX - DitroniX Power Energy Monitor Firmware**
