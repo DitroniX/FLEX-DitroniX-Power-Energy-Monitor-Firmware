@@ -1,5 +1,23 @@
-
 # FleX - DitroniX Power Energy Monitor Firmware
+
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [include](include/) | Firmware source and supporting files. |
+| [lib](lib/) | Supporting files and documentation. |
+| [src](src/) | Firmware source and supporting files. |
+
+### Files in this folder
+
+- [.gitignore](.gitignore)
+- [Configuration Header Examples.md](Configuration%20Header%20Examples.md)
+- [Example Output E32.md](Example%20Output%20E32.md)
+- [platformio.ini](platformio.ini)
+<!-- /ditronix-code-index -->
 
 ## FLeX Development Code Variants
 
@@ -125,6 +143,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
-
-
