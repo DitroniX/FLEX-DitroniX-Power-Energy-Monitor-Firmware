@@ -5,6 +5,11 @@ Read the chosen example’s README, configuration and source header before build
 
 ### Metering and calibration
 
+[CT Clamps](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+
+- **EPEM E36** · [ATM90E36A firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [100–500 A CT firmware table](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values#high-current-ct-clamps-100500-a)
+- **EPEM E32** · [ATM90E32AS firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values) · [100–500 A CT firmware table](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values#high-current-ct-clamps-100500-a)
+
 | Example or folder | What it provides |
 | --- | --- |
 | [FLEX LITE Test Code](FLEX%20LITE%20Test%20Code/) | Metering firmware example for this board or chip variant. Follow its own build and calibration notes. |

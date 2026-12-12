@@ -1,6 +1,13 @@
 
 # FleX - DitroniX Power Energy Monitor Firmware
 
+### EPEM current sensing and calibration
+
+[CT Clamps](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps) · [Rogowski Coils](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+
+- **EPEM E36** · [ATM90E36A firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values) · [100–500 A CT firmware table](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values#high-current-ct-clamps-100500-a)
+- **EPEM E32** · [ATM90E32AS firmware example values](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values) · [100–500 A CT firmware table](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/ATM90E32AS-firmware-example-values#high-current-ct-clamps-100500-a)
+
 ## FLeX Development Code Variants
 
 The initial release is **FLEX Lite.** and it's purpose is to test the EPEM board main GPIO's and ATM90E36, on reading data and outputting.
