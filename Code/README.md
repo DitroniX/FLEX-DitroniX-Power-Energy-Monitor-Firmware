@@ -1,6 +1,10 @@
 <!-- ditronix-code-index -->
 ## Example index
 
+## Reference documents
+
+- [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
+
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
 ### Metering and calibration

@@ -1,5 +1,8 @@
-
 # FleX - DitroniX Power Energy Monitor Firmware
+
+## Reference documents
+
+- [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
 
 ### EPEM current sensing and calibration
 
