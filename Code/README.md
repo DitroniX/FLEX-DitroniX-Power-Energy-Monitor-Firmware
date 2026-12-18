@@ -1,7 +1,7 @@
 <!-- ditronix-code-index -->
 ## Example index
 
-## Reference documents
+\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n## Reference documents
 
 - [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
 
@@ -66,4 +66,14 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
+
+
+## Firmware tree
+
+```text
+Code/
+├── FLEX LITE Test Code/
+├── FLEX LITE Test Code for EPEM ATM90E32/
+├── FLEX LITE Test Code for EPEM ATM90E36/
+```
 
