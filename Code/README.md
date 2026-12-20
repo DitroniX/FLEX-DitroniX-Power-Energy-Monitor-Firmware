@@ -77,3 +77,6 @@ Code/
 ├── FLEX LITE Test Code for EPEM ATM90E36/
 ```
 
+## Reference documents
+
+- [EPEM — Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)

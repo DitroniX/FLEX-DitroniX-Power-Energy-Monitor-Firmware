@@ -1,8 +1,30 @@
 # FleX - DitroniX Power Energy Monitor Firmware
 
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+FLEX LITE Test Code/
+├── include/
+│   ├── ATM90E3x.h
+│   └── Hardware.h
+├── src/
+│   ├── ATM90E3x.cpp
+│   └── main.cpp
+├── Configuration Header Examples.md
+├── Example Output E32.md
+├── Example Output E36.md
+├── Example Output.md
+├── platformio.ini
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
 **PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
 
 ## Reference documents
+
+- [EPEM — Board devices and functions](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
 
 - [CT clamps](https://ditronix.github.io/projects/epem/AC-Current-and-Power---CT-Clamps)
 - [Rogowski coils](https://ditronix.github.io/projects/epem/AC-Current-and-Power---Rogowski-Coils)
