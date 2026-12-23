@@ -1,10 +1,25 @@
 # FleX - DitroniX Power Energy Monitor Firmware
 
+<!-- ditronix-project-overview -->
+FLEX provides development and bring-up firmware for EPEM energy-monitoring boards, with examples that can form a starting point for custom applications.
+<!-- /ditronix-project-overview -->
+
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/flex/) · [Code docs](https://docs.ditronix.net/code/FLEX-DitroniX-Power-Energy-Monitor-Firmware/) · [Project updates](https://docs.ditronix.net/projects/flex/Updates) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Project at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Scope | EPEM hardware profiles and metering-device configuration. |
+| Initial release | FLEX Lite checks main GPIO and ATM90E36 operation. |
+| Examples | Meter readings, interface tests and optional display output. |
+| Configuration | Review firmware switches, calibration and the selected hardware before building. |
+<!-- /ditronix-project-at-a-glance -->
 
 ## Reference documents
 
