@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **FLEX Firmware**. Choose a
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/flex/) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
+[Project overview](https://docs.ditronix.net/projects/flex/) · [Project updates](https://docs.ditronix.net/projects/flex/Updates) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
 <!-- /ditronix-guide-links -->
 
 - [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
