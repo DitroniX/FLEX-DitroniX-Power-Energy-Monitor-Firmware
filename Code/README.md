@@ -3,6 +3,16 @@
 
 \r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n## Reference documents
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **FLEX Firmware**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/flex/) · [Discussions](https://github.com/DitroniX/FLEX-DitroniX-Power-Energy-Monitor-Firmware/discussions)
+<!-- /ditronix-guide-links -->
+
 - [ATM90E32 / ATM90E36 register reference](https://ditronix.github.io/projects/epem/ATM90E32-ATM90E36-Registers)
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
